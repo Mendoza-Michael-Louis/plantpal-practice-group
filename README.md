@@ -7,14 +7,7 @@ It allows users to monitor soil moisture levels and identify which plants need w
 The application aims to make plant care easier through simple and helpful features.
 It is developed using JavaScript and Node.js as a collaborative group project.
 
-Technologies Used
-- JavaScript
-- Node.js
-- Git
-- GitHub
-
-Developers
-This project is developed collaboratively as part of our Application Development and  Emerging Technologies
-
-Project Status
-Currently under development. More features will be added as the project progresses.
+# PetPal 🐾
+PetPal is an application designed to help pet owners manage their pets' daily needs.
+It provides reminders for feeding, grooming, vaccinations, and other activities.
+Our goal is to help pet owners provide better care for their furry companions.
