@@ -1,6 +1,12 @@
 # plantpal-practice-group
 wallahi we're finished
 
+# PlantPal 🌱
+> PlantPal is a plant monitoring application that helps users take care of their plants.
+It allows users to monitor soil moisture levels and identify which plants need watering.
+The application aims to make plant care easier through simple and helpful features.
+It is developed using JavaScript and Node.js as a collaborative group project.
+
 Technologies Used
 - JavaScript
 - Node.js
